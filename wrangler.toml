@@ -1,0 +1,22 @@
+name = "vintage-inventory-demo"
+main = "src/cloud.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+preview_urls = false
+
+[assets]
+directory = "public"
+binding = "ASSETS"
+run_worker_first = ["/tour.mp4", "/api/*"]
+
+[[durable_objects.bindings]]
+name = "VISITORS"
+class_name = "VisitorBox"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["VisitorBox"]
+
+[vars]
+HOMEPAGE_URL = "https://steven-portfolio.steven-cc4.workers.dev/"
+UPWORK_URL = "https://www.upwork.com/freelancers/~01fefd062f114e8558"
