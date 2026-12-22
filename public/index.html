@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#1d4e57">
+<title>Tansy &amp; Tin inventory (demo)</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="tour.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="demobar">
+  <span><strong>Demo site.</strong> The shop is made up.</span>
+  <a class="tourlink" href="tour.mp4">&#9654; Watch the tour (2:08)</a>
+  <span class="demobar-links"><a id="homeLink" href="http://localhost:4310/">&larr; Portfolio</a><a id="upworkLink" href="https://www.upwork.com/freelancers/~01fefd062f114e8558" target="_blank" rel="noopener noreferrer">Message me on Upwork</a></span>
+</div>
+<section class="tourband" aria-labelledby="tourTitle" style="--t-ink:#1c282d;--t-accent:#1d4e57">
+  <div class="tourwrap">
+    <a class="tourplay" href="tour.mp4" aria-label="Watch the video, 2:08"><img src="tour.jpg" alt="" width="1280" height="720"><span class="tourbtn"><span aria-hidden="true">&#9654;</span> Watch the video <small>2:08</small></span></a>
+    <div class="tourtext">
+      <h2 id="tourTitle">What this could do for a business</h2>
+      <ul><li>Answers while the customer is still there</li><li>Less kept in one person’s head</li><li>One list to look after</li></ul>
+    </div>
+  </div>
+</section>
+<header class="top">
+  <a class="brand" href="#items"><img src="icon.svg" alt="" width="34" height="34"><span><b>Tansy &amp; Tin</b><small>Vintage shop inventory</small></span></a>
+  <nav aria-label="Main">
+    <a href="#items" data-tab="items">Items</a>
+    <a href="#labels" data-tab="labels">Price labels</a>
+    <a href="#how" data-tab="how">How it works</a>
+  </nav>
+  <div class="top-actions">
+    <button id="phoneBtn" class="btn" type="button">Open on your phone</button>
+    <button id="panelBtn" class="btn" type="button" aria-expanded="false" aria-controls="panel">Behind the scenes <span id="badge" class="badge" hidden></span></button>
+  </div>
+</header>
+<main id="main" tabindex="-1"><p class="soft">Opening the storeroom&hellip;</p></main>
+<footer>
+  <p>Tansy &amp; Tin is made up and so is every item. Nothing here is connected to Etsy, eBay or Instagram. This demo is erased after a day.</p>
+  <button id="resetBtn" class="linkbtn" type="button">Reset this demo</button>
+</footer>
+<div id="bar"></div>
+<aside id="panel" class="panel" aria-label="Behind the scenes" hidden></aside>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<script type="module" src="app.js"></script>
+<script type="module" src="tour.js"></script>
+</body>
+</html>
