@@ -1,0 +1,20 @@
+{
+  "name": "vintage-shop-inventory",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/e2e.mjs",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "@fontsource/figtree": "^5.3.1",
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "jsqr": "^1.4.0",
+    "pdfjs-dist": "^6.5.438",
+    "playwright": "^1.66.1",
+    "pngjs": "^7.0.0",
+    "qrcode-generator": "^2.0.4",
+    "wrangler": "^4.0.0"
+  }
+}
